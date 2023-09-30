@@ -1,1 +1,1 @@
-Aqui adjuntaremos el link a google sheet de los casos de prueba
+## **En esta seccion nos enfocamos en la parte de calidad del proyecto donde se actualizara con un google sheet donde se pueden encontrar los casos de uso**
