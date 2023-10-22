@@ -2,6 +2,6 @@
 
 
 
-# Se agregar el link del drive donde estan los Test Case de la app de acuerdo a la consigna
+# Se agrega el link del drive donde estan los Test Case de la app de acuerdo a la consigna
 
 https://docs.google.com/spreadsheets/d/1m8lwmG7bIRwkOsltYkPRfAwkoj6pvYhYJRhFe4KMe9U/edit?usp=sharing
