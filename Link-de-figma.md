@@ -1,0 +1,1 @@
+Link de figma: https://www.figma.com/file/KN0MXFOk0QfTZjQ61ukSIT/Tinder-Car?type=design&node-id=0-1&mode=design&t=3q6qW4aRpX42nP7b-0
