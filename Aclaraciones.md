@@ -1,0 +1,3 @@
+-subimos un nuevo modelo de entidad relación donde quedaron dos tablas ya que terminamos utilizando dos tablas porque elegimos hacer el CRUD del login y para levantar los datos de las cocheras que se encuentran en el home
+
+-Agregue el documento IEEE 830 a la documentación en github porque la vez anterior no se podía ver en el drive por cualquier problema. Si bien lo habilité para que se pueda editar pero para no tener incovenientes.
